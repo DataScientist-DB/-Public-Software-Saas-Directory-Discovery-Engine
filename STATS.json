@@ -1,0 +1,13 @@
+{
+  "mode": "saas_directories",
+  "maxPages": 1,
+  "maxListings": 3,
+  "directory_scanned": 1,
+  "seed_blocked": 0,
+  "seed_failed": 0,
+  "listing_discovered": 15,
+  "listing_detail_fetched": 3,
+  "listing_extracted": 3,
+  "listing_blocked": 0,
+  "listing_failed": 0
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Public Software Finder (Purpose-based)",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Purpose / query",
+      "type": "string",
+      "description": "Describe the software you need (purpose), e.g. 'CRM for nonprofits', 'help desk', 'open source project management'.",
+      "editor": "textfield"
+    },
+    "expandQueries": {
+      "title": "Expand query into related searches",
+      "type": "boolean",
+      "description": "If enabled, the Actor will generate multiple related searches (synonyms, niches, 'open source', etc.).",
+      "default": true
+    },
+    "seedUrls": {
+      "title": "Seed URLs (advanced)",
+      "type": "array",
+      "description": "Optional. Provide direct seed URLs instead of a purpose query.",
+      "editor": "stringList",
+      "default": []
+    },
+    "source": {
+      "title": "Default source",
+      "type": "string",
+      "description": "Primary directory used for discovery. AlternativeTo is most stable. More sources can be added later.",
+      "editor": "select",
+      "default": "alternativeto",
+      "enum": ["alternativeto"]
+    },
+    "maxListings": {
+      "title": "Max listings",
+      "type": "integer",
+      "description": "Maximum number of software listings to extract in total.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 300
+    },
+    "useProxy": {
+      "title": "Use Apify Proxy",
+      "type": "boolean",
+      "description": "Recommended for stability (some sources block direct traffic).",
+      "default": true
+    },
+ "debug": {
+  "title": "Debug logging",
+  "type": "boolean",
+  "description": "Enable verbose debug logs (Playwright rendering, extracted fields, fallback behavior).",
+  "default": false
+}
+
+  },
+  "required": []
+}
